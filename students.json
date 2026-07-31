@@ -1,0 +1,23 @@
+[
+    {
+        "name": "CH SASANK",
+        "roll": "25b11ai171",
+        "branch": "aiml",
+        "year": 1,
+        "cgpa": "not avaliable"
+    },
+    {
+        "name": "B REVANTH",
+        "roll": "25b11ai167",
+        "branch": "aiml",
+        "year": 2,
+        "cgpa": 9.17
+    },
+    {
+        "name": "CH AKSHITH",
+        "roll": "25b11ai019",
+        "branch": "aiml",
+        "year": 2,
+        "cgpa": 8.07
+    }
+]
